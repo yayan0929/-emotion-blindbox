@@ -1,0 +1,5 @@
+根据之前的部署记录，你的网站地址是：
+
+https://singular-bubblegum-a0f42f.netlify.app
+
+这个就是你现在部署在 Netlify 上的情绪盲盒网站的地址。
